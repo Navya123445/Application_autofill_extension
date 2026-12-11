@@ -1,0 +1,17 @@
+# Environments
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Personal data (keep local only)
+resume.md
+profile.json
+*.pdf
+*_extracted.txt
+pdf_text*.txt

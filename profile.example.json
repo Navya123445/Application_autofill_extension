@@ -1,0 +1,38 @@
+{
+  "first_name": "Alex",
+  "last_name": "Doe",
+  "full_name": "Alex Doe",
+  "email": "alex.doe@example.com",
+  "phone": "+1 555 010 0000",
+  "country": "Country",
+  "city": "City",
+  "state": "State",
+  "university": "Example University",
+  "degree": "Bachelor of Technology",
+  "major": "Computer Science",
+  "cgpa": "8.5",
+  "graduation_year": "2027",
+  "linkedin": "https://www.linkedin.com/in/your-handle/",
+  "github": "https://github.com/your-handle",
+  "languages": [
+    "English"
+  ],
+  "programming_languages": [
+    "Python"
+  ],
+  "frameworks": [
+    "PyTorch"
+  ],
+  "tools": [
+    "Git"
+  ],
+  "skills": [
+    "Machine Learning"
+  ],
+  "interests": [
+    "AI"
+  ],
+  "willing_to_relocate": true,
+  "authorized_to_work": true,
+  "requires_sponsorship": false
+}

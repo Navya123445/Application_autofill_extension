@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoFill Agent</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <div class="logo-icon">⚡</div>
+        <h1>AutoFill Agent</h1>
+      </div>
+      <nav class="tabs">
+        <button class="tab active" data-tab="main">Fill</button>
+        <button class="tab" data-tab="settings">Settings</button>
+      </nav>
+    </header>
+
+    <!-- Main Tab -->
+    <section id="tab-main" class="tab-content active">
+      <div class="hero">
+        <p class="hero-text">Scan the current page and auto-fill all form fields using your resume & AI.</p>
+      </div>
+
+      <button id="btn-fill" class="btn-fill">
+        <span class="btn-fill-icon">🚀</span>
+        <span class="btn-fill-text">Fill Form</span>
+      </button>
+
+      <div id="status-area" class="status-area hidden">
+        <div class="status-bar">
+          <div class="status-progress" id="status-progress"></div>
+        </div>
+        <p class="status-text" id="status-text">Initializing...</p>
+      </div>
+
+      <div id="result-area" class="result-area hidden">
+        <div class="result-icon" id="result-icon">✅</div>
+        <p class="result-text" id="result-text">Filled 0 fields successfully!</p>
+      </div>
+    </section>
+
+    <!-- Settings Tab -->
+    <section id="tab-settings" class="tab-content">
+      <div class="settings-group">
+        <label class="label" for="api-key">
+          <span class="label-icon">🔑</span> Gemini API Key
+        </label>
+        <div class="input-wrapper">
+          <input type="password" id="api-key" class="input" placeholder="Paste your Gemini API key...">
+          <button class="toggle-vis" id="toggle-key" title="Show/Hide">👁️</button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <label class="label" for="resume-text">
+          <span class="label-icon">📄</span> Resume (Markdown)
+        </label>
+        <textarea id="resume-text" class="textarea" rows="8" placeholder="Paste your resume in Markdown format..."></textarea>
+      </div>
+
+      <div class="settings-group">
+        <label class="label" for="profile-text">
+          <span class="label-icon">👤</span> Profile (JSON)
+        </label>
+        <textarea id="profile-text" class="textarea" rows="6" placeholder='{"first_name": "Your Name", ...}'></textarea>
+      </div>
+
+      <button id="btn-save" class="btn-save">
+        <span>💾</span> Save Settings
+      </button>
+      <p class="save-status hidden" id="save-status">✅ Settings saved!</p>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
